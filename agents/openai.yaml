@@ -1,0 +1,4 @@
+interface:
+  display_name: DataArchitect
+  short_description: Model data integrity and plan database changes
+  default_prompt: Use $dataarchitect to design data models, integrity rules and reversible database migrations with operational evidence. Respond in my language.
